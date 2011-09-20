@@ -1,0 +1,32 @@
+Currently Partify depends on the following projects:
+
+* Flask - the Python microframework for web development
+* Flask-WTF - a Flask extension for WTForms support
+* Flask-SQLAlchemy - a Flask extension for SQLAlchemy support
+* SQLAlchemy - a SQL abstraction framework for easy database-independence
+* WTForms - web forms made easy
+* Coffeescript - a scripting language which compiles to Coffeescript
+
+
+To get setup:
+Install the python packages
+    easy_install flask flask-wtf flask-sqlalchemy
+Install the Coffeescript compiler
+Install Node.js
+    mkdir ~/sources
+    cd ~/sources
+    git clone git://github.com/joyent/node.git
+    cd node
+    git checkout v0.4.11
+    export JOBS=2
+    mkdir ~/local
+    ./configure --prefix=$HOME/local/node
+    make
+    make install
+    echo 'export PATH=$HOME/local/node/bin:$PATH' >> ~/.profile
+    echo 'export NODE_PATH=$HOME/local/node:$HOME/local/node/lib/node_modules' >> ~/.profile
+    source ~/.profile
+Install NPM
+    curl http://npmjs.org/install.sh | sh
+Install Coffeescript
+    npm install -g coffee-script
