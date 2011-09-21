@@ -6,6 +6,7 @@ Currently Partify depends on the following projects:
 * SQLAlchemy - a SQL abstraction framework for easy database-independence
 * WTForms - web forms made easy
 * Coffeescript - a scripting language which compiles to Coffeescript
+* Maybe SQLite? Definitely another database if I decide to use one.
 
 
 To get setup:
