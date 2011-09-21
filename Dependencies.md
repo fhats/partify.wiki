@@ -9,10 +9,13 @@ Currently Partify depends on the following projects:
 
 
 To get setup:
+
 Install the python packages
+    
     easy_install flask flask-wtf flask-sqlalchemy
-Install the Coffeescript compiler
-Install Node.js
+
+Install Node.js (needed for Coffeescript)
+    
     mkdir ~/sources
     cd ~/sources
     git clone git://github.com/joyent/node.git
@@ -26,7 +29,11 @@ Install Node.js
     echo 'export PATH=$HOME/local/node/bin:$PATH' >> ~/.profile
     echo 'export NODE_PATH=$HOME/local/node:$HOME/local/node/lib/node_modules' >> ~/.profile
     source ~/.profile
-Install NPM
+
+Install NPM (needed for Coffeescript)
+
     curl http://npmjs.org/install.sh | sh
+
 Install Coffeescript
+
     npm install -g coffee-script
