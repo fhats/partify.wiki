@@ -17,6 +17,10 @@ Make sure you have a directory in which to put your database file (eg. if you us
 
 As easy as `python partify/database.py`. That file also has some functions that you can run from ipython or another REPL to clear and initialize the db.
 
+### Build the Javascript
+
+The Javascript that runs in the browser is not included in the repository by default because it is compiled to from a language called Coffeescript. Issue the command `make` to compile the packaged Coffeescript into Javascript, which is suitable to be interpreted by the browser.
+
 ### Run the project!
 
 When you have the configuration file and database created, you can run the project by running run.py in a Python interpreter, i.e. `python run.py`. The application will start the development server listening on localhost at port 5000.
