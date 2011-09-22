@@ -1,5 +1,6 @@
 Currently Partify depends on the following projects:
 
+* Python 2.6+
 * Flask - the Python microframework for web development
 * Flask-WTF - a Flask extension for WTForms support
 * Flask-SQLAlchemy - a Flask extension for SQLAlchemy support
