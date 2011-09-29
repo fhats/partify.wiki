@@ -7,3 +7,7 @@
 ## Design
 
 [[Structure]] - Information about the structure of the project as well as notes on the design of certain subsystems.
+
+## Development Milestones
+
+[[Milestone:-Proof-of-Concept]]
