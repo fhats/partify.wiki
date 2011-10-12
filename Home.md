@@ -10,6 +10,6 @@
 
 ## Development Milestones
 
-[[Milestone:-Proof-of-Concept]]
-
 [[Milestone:-v0.1]]
+
+[[Milestone:-Proof-of-Concept]]
