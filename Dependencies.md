@@ -7,14 +7,14 @@ Currently Partify depends on the following projects:
 * SQLAlchemy - a SQL abstraction framework for easy database-independence
 * WTForms - web forms made easy
 * Coffeescript - a scripting language which compiles to Coffeescript
-* Maybe SQLite? Definitely another database if I decide to use one.
+* Tornado - a powerful python web server (recommended over the default "builtin" server)
 
 
 To get setup:
 
 Install the python packages
     
-    easy_install flask flask-wtf flask-sqlalchemy
+    easy_install flask flask-wtf flask-sqlalchemy tornado
 
 Install Node.js (needed for Coffeescript)
     
