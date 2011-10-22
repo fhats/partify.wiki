@@ -58,4 +58,4 @@ The Javascript that runs in the browser is not included in the repository by def
 
 ### Run the project!
 
-When you have the configuration file and database created, you can run the project by running run.py in a Python interpreter, i.e. `python run.py`. The application will start the development server listening on localhost at port 5000.
+When you have the configuration file and database created, you can run the project by running run.py in a Python interpreter, i.e. `python run.py`. The application will start using the configuration options specified in config.py.
