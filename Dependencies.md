@@ -6,7 +6,7 @@ Currently Partify depends on the following projects:
 * Flask-SQLAlchemy - a Flask extension for SQLAlchemy support
 * SQLAlchemy - a SQL abstraction framework for easy database-independence
 * WTForms - web forms made easy
-* Coffeescript - a scripting language which compiles to Coffeescript
+* CoffeeScript - a scripting language which compiles to JavaScript
 * Tornado - a powerful python web server (recommended over the default "builtin" server)
 
 
