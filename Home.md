@@ -2,6 +2,8 @@
 
 [[Installation]]
 
+[[Configuration]]
+
 [[Dependencies]] - Information about the dependencies Partify needs to run. You'll need to install these before you can run the project if you are installing Partify manually.
 
 ## Design
