@@ -1,5 +1,6 @@
 This page is intended to help you get started using Partify. If you have any problems or questions, please don't hesitate to email me at fred.hatfull@gmail.com or to join #partify on irc.freenode.net. Maybe sometime I will get a mailing list set up...
 
+<a name="easyway" />
 ## The Easy Way ##
 
 Installation of Partify and Mopidy is relatively easy, and I have automated the process via a shell script. This script is currently targeted toward Ubuntu systems and is only tested against Ubuntu 11.04 (but should work in theory with any recent Ubuntu version). For installation on other operating systems, see [The Hard(er) Way](#hardway).
@@ -10,7 +11,7 @@ To install Partify on Ubuntu, simply run the following command from a terminal:
 
 The script will download and install [Mopidy](http://www.mopidy.com), the music player that does the heavy lifting of streaming music from Spotify; download and install the tools needed to install Partify; prompt you for your [Spotify Premium](http://www.spotify.com/us/get-spotify/overview/) account details; set up Mopidy and Partify to run when Ubuntu starts up; and starts Mopidy and Partify.
 
-After you have run the installation script you should proceed to the [[Configuration]] page.
+Congratulations! You now are almost ready to start jamming! After you have run the installation script you should point your web browser at http://127.0.0.1:5000/ proceed to the [[Configuration]] page.
 
 For technical individuals, a few notes about this script:
 
@@ -23,4 +24,34 @@ For technical individuals, a few notes about this script:
 <a name="hardway" />
 ## The Hard(er) Way ##
 
-* Do this too.
+Partify itself is not too difficult to install, but Mopidy may present other challenges. This guide assumes you have a working Mopidy server running, and will only cover Partify installation. For details on getting Mopidy set up and running, see the [Mopidy documentation](http://www.mopidy.com/docs/master/).
+
+The first thing you should do is make sure that you are running a version of Python needed to run Partify. You can check this by opening a terminal and typing:
+
+```python --version```
+
+You should get a response that looks something like `Python 2.7.1`. If the number reported by this command is less than 2.6, you should upgrade to a later version of Python, which can be downloaded from [the Python website](http://python.org/download/).
+
+Installing Partify and its dependencies is not, in fact, difficult. If you are looking for the most painless install method, simply install Partify using easy_install as root:
+
+```sudo easy_install partify```
+
+or on Windows:
+
+```easy_install partify```
+
+Note that doing so will install Partify and its dependencies as system packages, which may not be ideal if you are running projects which use different versions of Partify's dependencies. To avoid this one can use a virtualenv, which is documented at its [PyPI page](http://pypi.python.org/pypi/virtualenv). If you aren't sure how to do this or aren't sure if you have any installed applications that will conflict with Partify, simply try the command above.
+
+You will now have a new application on your system called `run_partify`. Executing this command will start Partify. This command can be wrapped in initialization scripts that are pertinent to your operating system in order to start Partify when your computer starts. Example Ubuntu upstart scripts can be found at http://partify.us/static/scripts/partify.conf and http://partify.us/static/scripts/mopidy.conf
+
+Execute `run_partify`, point your web browser at http://127.0.0.1:5000/ , and head on over to the [[Configuration]] page.
+
+## From Source ##
+
+Partify can also be installed from source if you want to be running the latest, potentially unstable, code. This section is intended for people who know what they are doing; if you aren't comfortable with the procedure outlined here, trying installing [The Easy Way](#easyway) or [The Hard(er) Way](#hardway).
+
+### What You Need ###
+
+* git
+* python 2.6 or later
+* python setuptools 
