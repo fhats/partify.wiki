@@ -55,3 +55,51 @@ Partify can also be installed from source if you want to be running the latest, 
 * git
 * python 2.6 or later
 * python setuptools 
+
+### Install the Dependencies ###
+
+Either in a virtualenv or as root, install the following Python packages:
+
+* Flask
+* Flask-WTF
+* Flask-SQLAlchemy
+* Tornado
+
+```easy_install flask flask-sqlalchemy flask-wtf tornado```
+
+Next, install Coffeescript. To do so, you need Node.js:
+
+(from http://nodejs.org/#download)
+
+    mkdir ~/sources
+    cd ~/sources
+    git clone git://github.com/joyent/node.git
+    cd node
+    git checkout v0.4.11
+    export JOBS=2
+    mkdir ~/local
+    ./configure --prefix=$HOME/local/node
+    make
+    make install
+    echo 'export PATH=$HOME/local/node/bin:$PATH' >> ~/.profile
+    echo 'export NODE_PATH=$HOME/local/node:$HOME/local/node/lib/node_modules' >> ~/.profile
+    source ~/.profile
+
+Install NPM, the Node.js Package Manager
+
+(from http://npmjs.org/)
+
+```curl http://npmjs.org/install.sh | sh```
+
+Finally, install Coffeescript
+
+```npm install -g coffee-script```
+
+### Download the Source ###
+
+Make a directory where you can keep the Partify source and change to it. I call mine `sources`:
+
+```mkdir ~/sources
+cd ~/sources```
+
+Download the source from the Partify git repository
