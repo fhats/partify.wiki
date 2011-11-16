@@ -102,4 +102,13 @@ Make a directory where you can keep the Partify source and change to it. I call 
 ```mkdir ~/sources
 cd ~/sources```
 
-Download the source from the Partify git repository
+Download the source from the Partify git repository:
+
+```git clone git://github.com/fxh32/partify.git```
+
+### Pick your version ###
+
+By default, the master branch of the repository will be checked out. For different versions of the code, check out a different branch:
+
+* `master` - Contains the latest stable code from the last version milestone.
+* `develop` - Contains the latest semi-stable code that has been committed towards the next milestone. Generally 
