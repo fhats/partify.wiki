@@ -124,7 +124,7 @@ Of course, you can at any time make sure you are up to date with the latest code
 
 The last step that needs to happen before you can run Partify is compilation of the Coffeescript into Javascript assets. This can be done by simply issuing
 
-```make```
+    make
 
 You can now run Partify!
 
