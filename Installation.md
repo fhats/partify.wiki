@@ -128,6 +128,6 @@ The last step that needs to happen before you can run Partify is compilation of 
 
 You can now run Partify!
 
-    bin/run_partify
+    run_partify
 
 _Please note: the preceding instruction to install Partify from source were compiled from memory and should be fairly accurate; however, if you spot any discrepancies or have any trouble, please let me know._
