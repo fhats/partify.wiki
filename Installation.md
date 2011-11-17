@@ -48,7 +48,7 @@ Execute `run_partify`, point your web browser at http://127.0.0.1:5000/ , and he
 
 ## From Source ##
 
-Partify can also be installed from source if you want to be running the latest, potentially unstable, code. This section is intended for people who know what they are doing; if you aren't comfortable with the procedure outlined here, trying installing [The Easy Way](#easyway) or [The Hard(er) Way](#hardway).
+Partify can also be installed from source if you want to be running the latest, potentially unstable, code. This section is intended for people who know what they are doing; if you aren't comfortable with the procedure outlined here, trying installing [The Easy Way](#easyway) or [The Hard(er) Way](#hardway). To my knowledge this only works on OSX/Linux at this time, but I'm sure it could be made to work for Windows. Getting Coffeescript to work on Windows can be finnicky and you'll need some version of make, but otherwise everything _should_ run fine on Windows...
 
 ### What You Need ###
 
@@ -120,3 +120,16 @@ Of course, you can at any time make sure you are up to date with the latest code
 
 ```git pull```
 
+### Run Partify ###
+
+The last step that needs to happen before you can run Partify is compilation of the Coffeescript into Javascript assets. This can be done by simply issuing
+
+```make```
+
+You can now run Partify!
+
+```bin/run_partify```
+
+
+
+_Please note: the preceding instruction to install Partify from source were compiled from memory and should be fairly accurate; however, if you spot any discrepancies or have any trouble, please let me know._
