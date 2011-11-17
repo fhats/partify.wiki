@@ -111,4 +111,12 @@ Download the source from the Partify git repository:
 By default, the master branch of the repository will be checked out. For different versions of the code, check out a different branch:
 
 * `master` - Contains the latest stable code from the last version milestone.
-* `develop` - Contains the latest semi-stable code that has been committed towards the next milestone. Generally 
+* `develop` - Contains the latest semi-stable code that has been committed towards the next milestone. Typically ahead of `master` and has branches folded into it when they close issues. Generally usable but not guaranteed not to break things.
+* `<name>_<issue_number>` - a branch containing work on the issue `<name>` with issue number `<issue_number>`. Very likely to break things if `<issue_number>` has not been closed yet
+
+```git checkout (master|develop|<name>_<issue_number>)```
+
+Of course, you can at any time make sure you are up to date with the latest code on Github by issuing
+
+```git pull```
+
