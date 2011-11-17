@@ -9,8 +9,14 @@ To edit Partify's configuration, you must be logged in to a Partify user account
 
 ### Stuff You'll Need to Change ###
 
-**MPD Server Hostname** - If you aren't sure what to set this to and just installed Partify [the Easy Way](/fxh32/partify/wiki/Installation#easyway), simply enter `localhost`
+* **MPD Server Hostname** - If you aren't sure what to set this to and just installed Partify [the Easy Way](/fxh32/partify/wiki/Installation#easyway), simply enter `localhost`
+* **MPD Server Port** - If you aren't sure what to set this to and just installed Partify [the Easy Way](/fxh32/partify/wiki/Installation#easyway), simply enter `6600`
+* **Underlying Server Software** - Set this to `Tornado`
 
-**MPD Server Port** - If you aren't sure what to set this to and just installed Partify [the Easy Way](/fxh32/partify/wiki/Installation#easyway), simply enter `6600`
+### Stuff You'll Want to Change ###
+
+* **Port to Listen to On** - Set this to `80` if you want to be able to access your Partify installation by simply going to http://<your_server_with_partifys_hostname> instead of http://<your_server_with_partifys_hostname>:5000
+
+* 
 
 ## Reference ##
