@@ -99,8 +99,8 @@ Finally, install Coffeescript
 
 Make a directory where you can keep the Partify source and change to it. I call mine `sources`:
 
-```mkdir ~/sources
-cd ~/sources```
+    mkdir ~/sources
+    cd ~/sources
 
 Download the source from the Partify git repository:
 
