@@ -24,6 +24,30 @@ To edit Partify's configuration, you must be logged in to a Partify user account
 
 ## Reference ##
 
-**MPD Server Hostname** - Tells Partify what hostname to find the Mopidy server on. Required for playing music (Partify does not play music, but relies on Mopidy to do so.
+**MPD Server Hostname** - Tells Partify what hostname to find the Mopidy server on. Required for playing music (Partify does not play music, but relies on Mopidy to do so. Can be any valid hostname string.
+
+_Default:_ `<blank>`
+
+**MPD Server Port** - Tells Partify what port the Mopidy server is listening on. Can be an integer from 0-65535.
+
+_Default:_ `0`
+
+**Underlying Server Software** - Specifies what web server technology should be used to serve Partify. Can be either `builtin debugging server` or `Tornado`. `Tornado` should be used for best results as it is a mature web server technology. `builtin debugging server` can be useful for finding problems if you are developing for Partify.
+
+_Default:_ `builtin debugging server`
+
+**Hostname to Listen On** - Specifies the hostname that Partify should listen on for incoming connections. `0.0.0.0` will listen for connections from other hosts, `127.0.0.1` will only listen for connections from the computer that is running Partify.
+
+_Default:_ `0.0.0.0`
+
+**Port to Listen On** - Specifies the port that Partify should listen on for incoming connections.
+
+_Default:_ `5000`
+
+**Last.fm API Key** - Specifies a Last.fm API key that can be used by the player to fetch content from Last.fm, like the now playing artist image. Can be obtained from http://www.last.fm/api/account .
+
+_Default:_ `<blank>`
+
+**Last.fm API Secret** - Specifies a Last.fm API secret. The secret is not currently needed for anything, but may be useful in the future for writing information back to Last.fm, like scrobbling tracks or getting radio data. Can be obtained from http://www.last.fm/api/account .
 
 _Default:_ `<blank>`
