@@ -4,6 +4,8 @@
 
 [[Configuration]]
 
+[[Upgrading]]
+
 ## Design
 
 [[Structure]] - Information about the structure of the project as well as notes on the design of certain subsystems.
