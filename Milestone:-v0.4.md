@@ -24,4 +24,20 @@ The primary goal of v0.4 was to provide a mixture of features and bugfixes to co
 
 ## Bugs Fixed ##
 
-* (#45)
+* (#45) **Fixed Content Tab Styling** - Previously the content tabs (My Queue, Add Track, Party Queue, etc...) and the display area for the content of those tabs was using the default styling provided by jQueryUI, which is quite poor. The styling has been updated to be more pleasing visually.
+
+* (#72) **Improved Form Feedback** - Improved feedback for the registration and login forms.
+
+* (#73) **Show Times with Hours** - The time strings that show queue length, track lengths, and other times would only show minutes and seconds. These strings will now correctly format times up to days in length.
+
+* (#80) **Fixed NaN in Elapsed Times** - Due to a bug in the updating routine for player status the elapsed time would sometimes toggle between NaN and 0:00 when a track is not playing. This has been rectified.
+
+* (#81) **Year No Longer Defaults to NaN** - When no track is queued Partify would sometimes show the year as NaN instead of displaying nothing.
+
+* (#82) **Removed Maximum Password Length**
+
+* (#83) **Removed Minimum Username Length** - Minimum is now 1
+
+* (#84) **Properly Randomize SECRET_KEY, SESSION_KEY** - SECRET_KEY and SESSION_KEY were previously being set to None. They have been rectified to properly randomize by default.
+
+* (#85) **Updated Default Configuration Values to be More Beginner Friendly** - Updated the default MPD hostname and port to agree with the default setup script and changed the default server software to be Tornado.
