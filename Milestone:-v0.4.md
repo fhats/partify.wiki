@@ -41,3 +41,13 @@ The primary goal of v0.4 was to provide a mixture of features and bugfixes to co
 * (#84) **Properly Randomize SECRET_KEY, SESSION_KEY** - SECRET_KEY and SESSION_KEY were previously being set to None. They have been rectified to properly randomize by default.
 
 * (#85) **Updated Default Configuration Values to be More Beginner Friendly** - Updated the default MPD hostname and port to agree with the default setup script and changed the default server software to be Tornado.
+
+* (#86) **Fix Add Track Button in Firefox** - The plus icon for the add track buttons were misplaced in Firefox.
+
+* (#101) **Fix Search Result Highlighting** - Search result highlighting would highlight spacers and album detail sections.
+
+* (#102) **Firefox Shows Ellipsis on Queue Grips** - Fixed the queue rearrangement grips so that they don't show the overflow ellipsis that is reserved for text.
+
+* (#103) **Firefox Expands First Album Track** - Fixed the album image display to work around a bug in Firefox that would cause the first track of an album to be displayed with the same height as the album image for the album.
+
+* (#106) **Fix Statistics Images** - Images for statistics were getting mixed up because of non-unique identifiers on the image tags.
