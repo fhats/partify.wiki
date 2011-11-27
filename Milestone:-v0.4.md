@@ -1,0 +1,9 @@
+## Goals ##
+
+The primary goal of v0.4 was to provide a mixture of features and bugfixes to continue to refine and polish the project's interface and flesh out the project's feature set.
+
+## Features Implemented ##
+
+* (#37) **Search Results Album Display** - Created a display for album art and other album details in search results when the number of tracks from the same album exceeds a certain threshold.
+* (#64) **Voting Mechanism** - Enabled voting on tracks that are playing or are in the play queue in some play modes. Modes with voting enabled allow users to provide feedback on other user's tracks, which may affect the track's queue position.
+* 
