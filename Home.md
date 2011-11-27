@@ -12,6 +12,8 @@
 
 ## Development Milestones
 
+[[Milestone:-v0.4]]
+
 [[Milestone:-v0.3]]
 
 [[Milestone:-v0.2]]
