@@ -6,4 +6,5 @@ The primary goal of v0.4 was to provide a mixture of features and bugfixes to co
 
 * (#37) **Search Results Album Display** - Created a display for album art and other album details in search results when the number of tracks from the same album exceeds a certain threshold.
 * (#64) **Voting Mechanism** - Enabled voting on tracks that are playing or are in the play queue in some play modes. Modes with voting enabled allow users to provide feedback on other user's tracks, which may affect the track's queue position.
-* 
+* (#67) **Button Theming** - Fixed up theming on buttons that had none so that they are more uniformly themed throughout the project.
+* (#71) **History & Statistics** - Implemented tracking of play history and provided an interface to view and page through the play history. Also provided an interface to view statistics that can be calculated from the history.
