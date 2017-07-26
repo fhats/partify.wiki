@@ -1,7 +1,8 @@
 This page is intended to help you get started using Partify. If you have any problems or questions, please don't hesitate to email me at fred.hatfull@gmail.com or to join #partify on irc.freenode.net. Maybe sometime I will get a mailing list set up...
 
 <a name="easyway" />
-## The Easy Way ##
+
+## The Easy Way
 
 Installation of Partify and Mopidy is relatively easy, and I have automated the process via a shell script. This script is currently targeted toward Ubuntu systems and is only tested against Ubuntu 11.04 (but should work in theory with any recent Ubuntu version). For installation on other operating systems, see [The Hard(er) Way](#hardway).
 
@@ -22,6 +23,7 @@ For technical individuals, a few notes about this script:
 * Along the same lines, Partify installs all of its dependencies as system packages, not in a virtualenv. This is done to simplify installation. This is frowned upon by many Pythonistas, but if you are one of those people then you probably won't obejct to [doing things the hard way](#hardway) any way.
 
 <a name="hardway" />
+
 ## The Hard(er) Way ##
 
 Partify itself is not too difficult to install, but Mopidy may present other challenges. This guide assumes you have a working Mopidy server running, and will only cover Partify installation. For details on getting Mopidy set up and running, see the [Mopidy documentation](http://www.mopidy.com/docs/master/).
